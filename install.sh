@@ -5,11 +5,13 @@
 set -e
 echo "TMScanner kuruluyor..."
 
-sudo apt-get install -y python3 python3-pil python3-pil.imagetk imagemagick sane-utils
+sudo apt-get install -y python3 python3-pil python3-pil.imagetk imagemagick sane-utils tesseract-ocr tesseract-ocr-tur poppler-utils cups-client rclone zenity tkdnd
 
 sudo mkdir -p /usr/share/tmscanner
-sudo cp tmscanner.py /usr/share/tmscanner/tmscanner.py
+sudo cp tmscanner.py tmscanner_web.py document_ui.py document_tools.py native_dialog.py surukle_birak.py ocr_engine.py law_archive.py law_archive_ui.py /usr/share/tmscanner/
+sudo cp -r web /usr/share/tmscanner/
 sudo cp icon.png /usr/share/tmscanner/icon.png
+sudo cp -r ocr_models /usr/share/tmscanner/
 
 for size in 16 32 48 64 128 256; do
   [ -f "icon_${size}.png" ] && sudo mkdir -p /usr/share/icons/hicolor/${size}x${size}/apps && \

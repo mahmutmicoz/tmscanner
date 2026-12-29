@@ -1,9 +1,9 @@
 Package: tmscanner
-Version: 2.0.0
+Version: 3.0.0
 Section: graphics
 Priority: optional
 Architecture: all
-Depends: python3, python3-pil, python3-pil.imagetk, imagemagick, sane-utils
+Depends: python3, python3-pil, python3-pil.imagetk, imagemagick, sane-utils, tesseract-ocr, tesseract-ocr-tur, poppler-utils, cups-client, rclone
 Maintainer: Mahmut MİCOZKADIOĞLU <mahmutmicoz@gmail.com>
 Description: TMScanner - Universal Scanner Application
  Multi-language scanner application supporting ADF and flatbed scanning.

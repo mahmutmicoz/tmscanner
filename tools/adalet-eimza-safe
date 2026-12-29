@@ -1,0 +1,10 @@
+#!/bin/sh
+# Adalet Eimza 1.0.13 / AKIS process-exit compatibility workaround.
+set -eu
+akis_library=/lib/libakisp11.so
+if [ ! -r "$akis_library" ]; then
+    echo 'AKIS kütüphanesi bulunamadı: /lib/libakisp11.so' >&2
+    exit 1
+fi
+exec env LD_PRELOAD="$akis_library${LD_PRELOAD:+:$LD_PRELOAD}" \
+    /usr/lib/adalet-eimza-tray/bin/adalet-eimza-tray "$@"

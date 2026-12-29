@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/tesseract-ocr/tessdata_best",
+  "file": "tur.traineddata",
+  "downloaded": "2026-10-08",
+  "sha256": "e0c3338dc17503dc7d335a507c9ae01b2b46cfd07561171e1e1ac55d85e8e438",
+  "license": "Apache-2.0"
+}
